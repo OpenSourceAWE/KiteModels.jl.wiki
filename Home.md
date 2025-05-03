@@ -18,4 +18,4 @@ The concept is described here: https://www.tiira.ch/
 - Aeromechanical model: [KiteModels.jl](https://github.com/ufechner7/KiteModels.jl)
 - Aerodynamic model: [VortexStepMethod.jl](https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl)
 - Winch model: [WinchModels.jl](https://github.com/aenarete/WinchModels.jl)
-
+- Atmospheric model: [AtmosphericModels.jl](https://github.com/aenarete/AtmosphericModels.jl)
