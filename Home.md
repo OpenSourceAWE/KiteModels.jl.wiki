@@ -28,4 +28,5 @@ Main [issue](https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl/iss
 **Control software**  
 There is the old repository [KiteControllers.jl](https://github.com/aenarete/KiteControllers.jl), but this needs to be restructured. Suggestions:
 - split off the winch controller and create a package `WinchControllers.jl`
-- create a new repo `SimpleKiteControllers`
+- create a new repo `SimpleKiteControllers.jl`  
+One of the first things to implement would be a path-following controller.
