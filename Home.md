@@ -17,7 +17,7 @@ The concept is described here: https://www.tiira.ch/
 **Simulation software overview**
 - Aeromechanical model: [KiteModels.jl](https://github.com/ufechner7/KiteModels.jl)  
 Main [issue](https://github.com/ufechner7/KiteModels.jl/issues/164)
-- Aerodynamic model: [VortexStepMethod.jl](https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl)
+- Aerodynamic model: [VortexStepMethod.jl](https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl)  
 Main [issue](https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl/issues/174)
 - Winch model: [WinchModels.jl](https://github.com/aenarete/WinchModels.jl)
 - Atmospheric model: [AtmosphericModels.jl](https://github.com/aenarete/AtmosphericModels.jl)
