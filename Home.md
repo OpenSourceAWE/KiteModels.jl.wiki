@@ -3,7 +3,7 @@
 ## Rotating Pair of Wings
 The concept is described here: https://www.tiira.ch/
 
-Advantages:
+**Advantages:**
 1. continues power production
 2. lower mass of the wing that concepts with wing mounted generators
 3. automated launch and landing is straightforward
