@@ -8,7 +8,7 @@ The concept is described here: https://www.tiira.ch/
 2. lower mass of the wing that concepts with wing mounted generators
 3. automated launch and landing is straightforward
 
-** Simulation software overview **
-Aeromechanical model: https://github.com/ufechner7/KiteModels.jl
-Aerodynamic model: https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl
+**Simulation software overview**
+- Aeromechanical model: [KiteModels.jl](https://github.com/ufechner7/KiteModels.jl)
+- Aerodynamic model: [VortexStepMethod.jl](https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl)
 
