@@ -5,7 +5,7 @@ The concept is described here: https://www.tiira.ch/
 
 **Advantages:**
 1. continues power production
-2. lower mass of the wing than concepts with wing mounted generators
+2. lower mass, costs and complexity of the wing than concepts with wing mounted generators
 3. automated launch and landing is straightforward
 
 **Components**
