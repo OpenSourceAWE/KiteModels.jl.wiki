@@ -30,3 +30,5 @@ There is the old repository [KiteControllers.jl](https://github.com/aenarete/Kit
 - split off the winch controller and create a package `WinchControllers.jl`
 - create a new repo `SimpleKiteControllers.jl`  
 One of the first things to implement would be a path-following controller.
+
+An alternative approach is being developed in the package [KitePredictiveControl.jl](https://github.com/Albatross-Kite-Transport/KitePredictiveControl.jl) .
