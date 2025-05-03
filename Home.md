@@ -22,3 +22,4 @@ Main [issue](https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl/iss
 - Winch model: [WinchModels.jl](https://github.com/aenarete/WinchModels.jl)
 - Atmospheric model: [AtmosphericModels.jl](https://github.com/aenarete/AtmosphericModels.jl)
 - 3D viewer and GUI: [KiteViewers.jl](https://github.com/aenarete/KiteViewers.jl)
+- Plotting: [ControlPlots.jl](https://github.com/aenarete/ControlPlots.jl)
