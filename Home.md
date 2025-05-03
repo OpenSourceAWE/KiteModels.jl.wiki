@@ -25,7 +25,7 @@ Main [issue](https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl/iss
 - Plotting: [ControlPlots.jl](https://github.com/aenarete/ControlPlots.jl)
 - Settings, logging and coordinate system transformations: [KiteUtils.jl](https://github.com/aenarete/ControlPlots.jl)
 
-**Control software**
-There is the old repository xxx, but this needs to be restructured. Suggestions:
+**Control software**  
+There is the old repository [KiteControllers.jl](https://github.com/aenarete/KiteControllers.jl), but this needs to be restructured. Suggestions:
 - split off the winch controller and create a package `WinchControllers.jl`
 - create a new repo `SimpleKiteControllers`
