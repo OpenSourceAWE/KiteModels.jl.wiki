@@ -19,8 +19,13 @@ The concept is described here: https://www.tiira.ch/
 Main [issue](https://github.com/ufechner7/KiteModels.jl/issues/164)
 - Aerodynamic model: [VortexStepMethod.jl](https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl)  
 Main [issue](https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl/issues/174)
-- Winch model: [WinchModels.jl](https://github.com/aenarete/WinchModels.jl)
+- Winch model: [WinchModels.jl](https://github.com/arepenarete/WinchModels.jl)
 - Atmospheric model: [AtmosphericModels.jl](https://github.com/aenarete/AtmosphericModels.jl)
 - 3D viewer and GUI: [KiteViewers.jl](https://github.com/aenarete/KiteViewers.jl)
 - Plotting: [ControlPlots.jl](https://github.com/aenarete/ControlPlots.jl)
-- Settings. logging and coordinate system transformations: [KiteUtils.jl](https://github.com/aenarete/ControlPlots.jl)
+- Settings, logging and coordinate system transformations: [KiteUtils.jl](https://github.com/aenarete/ControlPlots.jl)
+
+**Control software**
+There is the old repository xxx, but this needs to be restructured. Suggestions:
+- split off the winch controller and create a package `WinchControllers.jl`
+- create a new repo `SimpleKiteControllers`
