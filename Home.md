@@ -15,7 +15,8 @@ The concept is described here: https://www.tiira.ch/
 - tilting actuator
 
 **Simulation software overview**
-- Aeromechanical model: [KiteModels.jl](https://github.com/ufechner7/KiteModels.jl)
+- Aeromechanical model: [KiteModels.jl](https://github.com/ufechner7/KiteModels.jl)  
+https://github.com/ufechner7/KiteModels.jl/issues/164
 - Aerodynamic model: [VortexStepMethod.jl](https://github.com/Albatross-Kite-Transport/VortexStepMethod.jl)
 - Winch model: [WinchModels.jl](https://github.com/aenarete/WinchModels.jl)
 - Atmospheric model: [AtmosphericModels.jl](https://github.com/aenarete/AtmosphericModels.jl)
