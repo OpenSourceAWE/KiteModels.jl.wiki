@@ -36,5 +36,5 @@ One of the first things to implement would be a path-following controller.
 
 An alternative approach is being developed in the package [KitePredictiveControl.jl](https://github.com/Albatross-Kite-Transport/KitePredictiveControl.jl) .
 
-** MSc Thesis proposal **
+**MSc Thesis proposal**
 [MSc_Thesis_proposal](https://github.com/ufechner7/KiteModels.jl/blob/main/docs/msc_thesis/MSc_Thesis_proposal.pdf)
