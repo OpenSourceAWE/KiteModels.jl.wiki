@@ -40,7 +40,7 @@ An alternative approach is being developed in the package [KitePredictiveControl
 The following project implements an estimator, which would be in particular useful to estimate the wind speed at the kites:
 https://github.com/ocayon/EKF-AWE/tree/main
 
-It currently only supports LES kites in pumping mode of operation. Furthermore, it is not yet integrated with KiteModels.jl
+It currently only supports LEI kites in pumping mode of operation. Furthermore, it is not yet integrated with KiteModels.jl
 
 **MSc Thesis proposal**  
 [Modeling of a Rotating Pair of Wings for Offshore Wind Energy](https://github.com/ufechner7/KiteModels.jl/blob/main/docs/msc_thesis/MSc_Thesis_proposal.pdf)
