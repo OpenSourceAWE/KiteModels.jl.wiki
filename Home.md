@@ -1,4 +1,4 @@
-# Welcome to the KiteModels.jl wiki!
+# Open Source AWE for Simulation and Control
 
 ## Rotating Pair of Wings
 The concept is described here: https://www.tiira.ch/
