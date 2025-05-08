@@ -6,6 +6,8 @@ MegAWES is a Matlab/Simulink model of an airborne wind energy (AWE) system based
 
 https://github.com/awegroup/MegAWES
 
+It would be very valuable to port this model to Julia, firstly because of performance (MegAWES is very slow) and secondly because MegAWES requires a commercial software license (Matlab/ Simulink). Have a look at https://github.com/ufechner7/KiteModels.jl/issues/157 and leave a comment if you would be interested in picking up this task.
+
 ## LEI kite models
 ### KPS3
 This model assumes the kite to be a point mass. This is sufficient to model the aerodynamic forces, but the dynamic concerning the turning action of the kite is not realistic. When combined with a controller for the turn rate it can be used to simulate a pumping kite power system with medium accuracy.
