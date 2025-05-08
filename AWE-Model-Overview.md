@@ -16,6 +16,7 @@ This model represents the kite as a deforming rigid body, with orientation gover
 
 ### Three rotating wings
 A simulator for a particular kind of TRPT type. TRPT airborne wind energy is a class of windmills that are airborne and where the power of the flying part of the windmill is transferred using torque transfer through a tensile shaft. 
+This particular class of TRPT consists of a soft shaft (possibly with compression rods) and a number of kites rotating in a single layer, connected through a bridle, flying in a ring. And all the kites are of the same type.
 - https://github.com/tallakt/TRPTSim
 
 ### Rotating Pair of Wings
