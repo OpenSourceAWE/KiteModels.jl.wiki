@@ -1,5 +1,7 @@
 # Open Source AWE for Simulation and Control
 
+## RAM-air kite for ship propulsion
+
 ## Rotating Pair of Wings
 The concept is described here: https://www.tiira.ch/
 
