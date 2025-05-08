@@ -31,10 +31,15 @@ An alternative approach is being developed in the package [KitePredictiveControl
 #### Three rotating wings
 A simulator for a particular kind of TRPT type. TRPT airborne wind energy is a class of windmills that are airborne and where the power of the flying part of the windmill is transferred using torque transfer through a tensile shaft. 
 This particular class of TRPT consists of a soft shaft (possibly with compression rods) and a number of kites rotating in a single layer, connected through a bridle, flying in a ring. And all the kites are of the same type.
-- https://github.com/tallakt/TRPTSim
+- https://github.com/tallakt/TRPTSim (Implemented in Julia)
 
 ### Kite State Estimation
 The following project implements an estimator, which would be in particular useful to estimate the wind speed at the kites:
-https://github.com/ocayon/EKF-AWE/tree/main
+https://github.com/ocayon/EKF-AWE/tree/main (Implemented in Python)
+
+#### MegAWES (rigid wing, pumping mode of operation)
+MegAWES is a Matlab/Simulink model of an airborne wind energy (AWE) system based on a tethered rigid wing that is operated in pumping cycles producing multiple megawatt of electricity. The framework is a further development of the graduation project of Dylan Eijkelhof which was jointly supervised by TU Delft, ETH Zurich and DTU. The ultimate purpose is to provide a reference model of a megawatt-range AWE system and a computational framework to simulate its operation.
+
+https://github.com/awegroup/MegAWES
 
 It currently only supports LEI kites in pumping mode of operation. Furthermore, it is not yet integrated with `KiteModels.jl`.
