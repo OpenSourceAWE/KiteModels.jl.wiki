@@ -10,6 +10,7 @@ This model assumes the kite to consist of four-point masses with aerodynamic for
 ### KPS5
 
 ## RAM-air kite for ship propulsion
+This model represents the kite as a deforming rigid body, with orientation governed by quaternion dynamics. Aerodynamics are computed using the Vortex Step Method. The kite is controlled from the ground via four tethers.
 
 ## Rotating Pair of Wings
 The concept is described here: https://www.tiira.ch/
