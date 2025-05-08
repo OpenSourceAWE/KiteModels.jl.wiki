@@ -1,5 +1,12 @@
 # Open Source AWE for Simulation and Control
 
+## LEI kite models
+### KPS3
+
+### KPS4
+
+### KPS5
+
 ## RAM-air kite for ship propulsion
 
 ## Rotating Pair of Wings
