@@ -57,5 +57,5 @@ It currently only supports LEI kites in pumping mode of operation. Furthermore, 
 **MSc Thesis proposal**  
 [Modeling of a Rotating Pair of Wings for Offshore Wind Energy](https://github.com/ufechner7/KiteModels.jl/blob/main/docs/msc_thesis/MSc_Thesis_proposal.pdf)
 
-### Other concepts
+## Other concepts
 - https://github.com/tallakt/TRPTSim
