@@ -27,7 +27,7 @@ An alternative approach is being developed in the package [KitePredictiveControl
 
 ## Other open source software
 
-### Simulation
+### Simulation and Optimization
 #### Three rotating wings
 A simulator for a particular kind of TRPT type. TRPT airborne wind energy is a class of windmills that are airborne and where the power of the flying part of the windmill is transferred using torque transfer through a tensile shaft. 
 This particular class of TRPT consists of a soft shaft (possibly with compression rods) and a number of kites rotating in a single layer, connected through a bridle, flying in a ring. And all the kites are of the same type.
@@ -38,7 +38,7 @@ MegAWES is a Matlab/Simulink model of an airborne wind energy (AWE) system based
 
 https://github.com/awegroup/MegAWES
 
-#### AWEBox (Simulation and optimization of AWE systems)
+#### AWEBox
 AWEbox is a Python toolbox for modelling and optimal control of multiple-kite systems for Airborne Wind Energy (AWE). It provides interfaces that aim to take away from the user the burden of
 
 - generating optimization-friendly system dynamics for different combinations of modeling options.
