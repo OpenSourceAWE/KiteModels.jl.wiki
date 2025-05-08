@@ -1,5 +1,9 @@
 # Overview existing and planned AWE concepts and models
 
+## Rigid wing models
+### MegAWES
+
+
 ## LEI kite models
 ### KPS3
 This model assumes the kite to be a point mass. This is sufficient to model the aerodynamic forces, but the dynamic concerning the turning action of the kite is not realistic. When combined with a controller for the turn rate it can be used to simulate a pumping kite power system with medium accuracy.
