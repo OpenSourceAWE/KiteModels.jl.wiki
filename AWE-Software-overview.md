@@ -2,7 +2,7 @@
 
 ## Julia Kite Power Tools (common framework)
 
-### Simulation software overview
+### Simulation software
 
 - Aeromechanical model: [KiteModels.jl](https://github.com/ufechner7/KiteModels.jl)  
 Main [issue](https://github.com/ufechner7/KiteModels.jl/issues/164)
