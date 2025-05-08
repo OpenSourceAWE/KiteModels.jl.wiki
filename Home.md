@@ -4,6 +4,7 @@
 ### KPS3
 
 ### KPS4
+This model assumes the kite to consist of four-point masses with aerodynamic forces acting on points B, C and D. It reacts much more realistically than the one-point model because it has rotational inertia in every axis.
 
 ### KPS5
 
