@@ -38,3 +38,9 @@ The concept is described here: https://www.tiira.ch/
 - generator
 - two winches with two tethers
 - tilting actuator
+
+## Still missing
+No open source software is so far available for the following concepts:
+- Enerkite  
+  Semi-rigid wing, pumping mode of operation, rotational start and landing  
+  https://enerkite.de/en/
