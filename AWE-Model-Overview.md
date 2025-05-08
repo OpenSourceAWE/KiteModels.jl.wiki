@@ -6,7 +6,7 @@ MegAWES is a Matlab/Simulink model of an airborne wind energy (AWE) system based
 
 https://github.com/awegroup/MegAWES
 
-It would be very valuable to port this model to Julia, firstly because of performance (MegAWES is very slow) and secondly because MegAWES requires a commercial software license (Matlab/ Simulink). Have a look at https://github.com/ufechner7/KiteModels.jl/issues/157 and leave a comment if you would be interested in picking up this task.
+It would be very valuable to port this model to Julia, firstly because of performance (MegAWES is very slow) and secondly because MegAWES requires a commercial software license (Matlab/ Simulink). Have a look at [Add rigid wing model(]https://github.com/ufechner7/KiteModels.jl/issues/157) and leave a comment if you would be interested in picking up this task.
 
 ## LEI kite models
 ### KPS3
