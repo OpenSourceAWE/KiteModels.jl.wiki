@@ -38,6 +38,19 @@ MegAWES is a Matlab/Simulink model of an airborne wind energy (AWE) system based
 
 https://github.com/awegroup/MegAWES
 
+#### AWEBox (Simulation and optimization of AWE systems)
+AWEbox is a Python toolbox for modelling and optimal control of multiple-kite systems for Airborne Wind Energy (AWE). It provides interfaces that aim to take away from the user the burden of
+
+- generating optimization-friendly system dynamics for different combinations of modeling options.
+- formulating optimal control problems for common multi-kite trajectory types.
+- solving the trajectory optimization problem reliably
+- postprocessing and visualizing the solution and performing quality checks
+- tracking MPC design and handling for offline closed-loop simulations
+
+The main focus of the toolbox are rigid-wing, lift- and drag-mode multiple-kite systems.
+
+https://github.com/awebox/awebox
+
 ### Kite State Estimation
 The following project implements an estimator, which would be in particular useful to estimate the wind speed at the kites:
 https://github.com/ocayon/EKF-AWE/tree/main (Implemented in Python)
