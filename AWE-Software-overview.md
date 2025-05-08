@@ -1,6 +1,6 @@
 # AWE Software Overview
 
-## Julia Kite Power Tools (common framework)
+## Julia Kite Power Tools
 
 ### Simulation software
 
