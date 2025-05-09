@@ -16,6 +16,7 @@ This model assumes the kite to be a point mass. This is sufficient to model the 
 This model assumes the kite to consist of four-point masses with aerodynamic forces acting on points B, C and D. It reacts much more realistically than the one-point model because it has rotational inertia in every axis.
 
 ### KPS5
+The KPS5 model is a kite model that represents the kite using four mass points, combined with a bridle system and a tether. It incorporates key physical phenomena such as atmospheric wind profiles, tether drag, gravity, and aerodynamic forces using a Vortex Step Model (VSM). Steering is achieved by reeling the tether lines in or out, and the model offers more flexibility compared to the earlier KPS4 model by Uwe Fechner, aiming to replace it with improved physical realism and modelling capability, the point masses are located in a different position as opposed to the previous model. The new model has 2 points in the center section, and 1 on each side respectively in order to better match the inertia of the kite.
 
 ## RAM-air kite for ship propulsion
 This model represents the kite as a deforming rigid body, with orientation governed by quaternion dynamics. Aerodynamics are computed using the Vortex Step Method. The kite is controlled from the ground via four tethers.
